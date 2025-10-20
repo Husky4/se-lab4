@@ -1,0 +1,5 @@
+# Create a ship with 2 torpedos in the primary bay, and with 1 in the secondary bay
+GT4500,2,0,1,0
+TORPEDO,SINGLE # should have fired from the primary bay
+TORPEDO,SINGLE # should have fired from the secondary bay
+TORPEDO,SINGLE # should have fired from the primary once again bay
