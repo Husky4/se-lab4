@@ -1,0 +1,4 @@
+SUCCESS  # <- GT4500
+SUCCESS  # <- TORPEDO primary bay
+SUCCESS  # <- TORPEDO secondary bay
+SUCCESS  # <- TORPEDO primary bay has to succeed, otherwise the firing order was not alternating

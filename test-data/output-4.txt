@@ -1,0 +1,2 @@
+SUCCESS  # <- GT4500
+SUCCESS  # <- TORPEDO has to be able to fire although the secondary bay is empty

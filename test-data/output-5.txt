@@ -1,0 +1,3 @@
+SUCCESS  # <- GT4500
+SUCCESS  # <- TORPEDO firing all
+FAIL     # <- TORPEDO firing all again, but the stores are empty

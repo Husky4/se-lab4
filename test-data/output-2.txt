@@ -1,0 +1,3 @@
+SUCCESS  # <- GT4500
+SUCCESS  # <- TORPEDO from primary bay
+SUCCESS  # <- TORPEDO from primary bay again
